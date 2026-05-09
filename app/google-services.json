@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187839071778",
+    "project_id": "solitaire-infosys-9be15",
+    "storage_bucket": "solitaire-infosys-9be15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187839071778:android:cb2009582946889b4c6c7b",
+        "android_client_info": {
+          "package_name": "com.example.solitaireinfosys"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV4MN1jzY62CIE_FQRKGkMwzAP3jQYRBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

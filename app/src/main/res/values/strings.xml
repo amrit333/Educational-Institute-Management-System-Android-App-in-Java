@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Solitaire Infosys</string>
+    <string name="open_drawer" />
+    <string name="close_drawer" />
+</resources>

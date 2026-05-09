@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="Your Profile">
+        <menu>
+            <group>
+                              <item android:title="Course" android:icon="@drawable/course"/>
+                <item android:title="College" android:icon="@drawable/clg"/>
+            </group>
+        </menu>
+    </item>
+
+    <item android:title="Settings">
+        <menu>
+            <group>
+                <item android:title="Notifications" android:icon="@drawable/notification" android:id="@+id/notifications"/>
+                <item android:title="About Us" android:icon="@drawable/about" android:id="@+id/about"/>
+                <item android:title="Contact Us" android:icon="@drawable/contact" android:id="@+id/conctact_us"/>
+                <item android:title="Logout" android:icon="@drawable/logout" android:id="@+id/logout"/>
+                <item android:title="Delete Account" android:icon="@drawable/delete" android:id="@+id/delete"/>
+
+            </group>
+        </menu>
+    </item>
+</menu>

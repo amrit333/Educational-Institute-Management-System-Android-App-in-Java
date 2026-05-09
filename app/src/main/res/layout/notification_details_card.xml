@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/_12sdp"
+    android:layout_marginStart="@dimen/_4sdp"
+    android:layout_marginEnd="@dimen/_4sdp"
+    app:cardCornerRadius="@dimen/_22sdp"
+    app:cardElevation="@dimen/_5sdp"
+    app:cardBackgroundColor="@color/card_white"
+    app:strokeColor="@color/border_light"
+    app:strokeWidth="1dp">
+
+    <RelativeLayout
+        android:id="@+id/ll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_14sdp"
+        android:background="@color/card_white">
+
+        <!-- Trainer Image -->
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/photo"
+            android:layout_width="@dimen/_52sdp"
+            android:layout_height="@dimen/_52sdp"
+            android:src="@drawable/notification_icon_bg"
+
+            />
+
+        <!-- Trainer Name -->
+        <TextView
+            android:id="@+id/trainerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/photo"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:text="Trainer"
+            android:textColor="@color/blue_primary"
+            android:textSize="@dimen/_12ssp"
+            android:textStyle="bold"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <!-- Message Title -->
+        <TextView
+            android:id="@+id/messageTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/trainerName"
+            android:layout_toEndOf="@id/photo"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:text="New Announcement"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/_16ssp"
+            android:textStyle="bold"
+            android:fontFamily="@font/agbalumo"/>
+
+        <!-- Date -->
+        <TextView
+            android:id="@+id/date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/messageTitle"
+            android:layout_toEndOf="@id/photo"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="26 March 2026"
+            android:textColor="@color/text_gray"
+            android:textSize="@dimen/_11ssp"
+            android:fontFamily="@font/poppins"/>
+
+        <!-- Arrow -->
+        <ImageView
+            android:layout_width="@dimen/_36sdp"
+            android:layout_height="@dimen/_36sdp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+
+            android:padding="@dimen/_8sdp"
+            android:src="@drawable/arrow"
+            app:tint="@color/blue_primary"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue1">#498599</color>
+    <color name="blueTop">#203A43</color>
+    <color name="primaryBlue">#3A7BD5</color>
+    <color name="lightBlue">#6FA3E0</color>
+    <color name="gray">#A0A0A0</color>
+    <color name="darkBlue">#141E30</color>
+    <color name="blue">#61C0F6</color>
+    <color name="mix">#8AA0F4</color>
+    <color name="purple">#A48EF4</color>
+    <!-- Main Theme -->
+    <color name="bg_soft">#F8FAFC</color>
+    <color name="navy">#0F172A</color>
+    <color name="blue_primary">#2563EB</color>
+    <color name="blue_dark">#1E40AF</color>
+
+    <!-- Text -->
+    <color name="text_dark">#111827</color>
+    <color name="text_gray">#6B7280</color>
+
+    <!-- Cards -->
+    <color name="card_white">#FFFFFF</color>
+    <color name="border_light">#E5E7EB</color>
+
+    <!-- Extra UI -->
+    <color name="success_green">#22C55E</color>
+    <color name="warning_yellow">#FACC15</color>
+    <color name="soft_purple">#8B5CF6</color>
+    <color name="light_blue">#DBEAFE</color>
+
+
+
+
+
+
+
+</resources>
